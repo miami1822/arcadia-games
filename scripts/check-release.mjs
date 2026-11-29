@@ -1,6 +1,8 @@
+import {execFileSync} from "node:child_process";
 import {cpSync,readFileSync,writeFileSync,readdirSync,existsSync,mkdirSync,rmSync} from "node:fs";
 import {createHash} from "node:crypto";
 import {join} from "node:path";
+execFileSync(process.execPath,["scripts/test-release-watcher.mjs"],{stdio:"inherit"});
 const read=p=>readFileSync(p,"utf8"),ensure=(ok,msg)=>{if(!ok)throw Error("Release gate: "+msg);};
 const m=JSON.parse(read("release-manifest.json")),history=JSON.parse(read("release-history.json"));
 const valid=v=>typeof v==="string"&&/^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$/.test(v);
