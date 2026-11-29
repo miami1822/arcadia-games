@@ -5,8 +5,8 @@ Arcadia and Arcadia Creator are static for the current alpha. Everyone can build
 ## Enable GitHub Pages (one-time repository setting)
 
 1. Open https://github.com/miami1822/arcadia-games/settings/pages
-2. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-3. Select **main** as the branch and **/(root)** as the folder, then click **Save**.
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+3. Use the checked-in release-pages workflow to publish validated `dist/`.
 4. When GitHub reports that publishing succeeded, open:
    - https://miami1822.github.io/arcadia-games/
    - https://miami1822.github.io/arcadia-games/creator.html
@@ -14,7 +14,7 @@ Arcadia and Arcadia Creator are static for the current alpha. Everyone can build
 
 Those are conventional project-site URLs; they are **not verified as live until GitHub Pages reports a successful deployment**. Repository-admin GitHub Pages settings cannot currently be changed by the available GitHub connector.
 
-The repository has the site files at the root and includes `.nojekyll`. No external build tool, custom deployment workflow, or extra repository is required.
+The mandatory `npm run build` release gate generates `dist/`. Never publish directly from the source branch. Render must use `npm test && npm run build` and publish `dist/`.
 
 ## Updates
 
