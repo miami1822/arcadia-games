@@ -1,0 +1,11 @@
+[
+  {
+    "version": "0.2.1",
+    "date": "2026-11-28",
+    "title": "Arcadia release-standard candidate",
+    "changes": [
+      "Adds a shared footer release indicator, changelog and non-interrupting update banner to the arcade and Creator platform.",
+      "Preserves local creator drafts, school edition access and game playback."
+    ]
+  }
+]
