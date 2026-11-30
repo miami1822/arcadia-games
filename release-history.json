@@ -1,0 +1,21 @@
+[
+  {
+    "version": "0.2.2",
+    "date": "2026-11-30",
+    "title": "Curated Arcadia candidate",
+    "changes": [
+      "Retires the previous catalog from discovery and excludes retired game packages from the static release output.",
+      "Keeps Afterglow Arcade as an explicitly labeled legacy preview while its 3D remake is developed.",
+      "Adds mandatory catalog quality-record and publishing allowlist validation."
+    ]
+  },
+  {
+    "version": "0.2.1",
+    "date": "2026-11-28",
+    "title": "Arcadia release-standard candidate",
+    "changes": [
+      "Adds a shared footer release indicator, changelog and non-interrupting update banner to the arcade and Creator platform.",
+      "Preserves local creator drafts, school edition access and game playback."
+    ]
+  }
+]

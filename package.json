@@ -1,0 +1,10 @@
+{
+  "name": "arcadia-platform",
+  "version": "0.2.2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/check-release.mjs",
+    "test": "node --test tests/*.test.cjs"
+  }
+}
